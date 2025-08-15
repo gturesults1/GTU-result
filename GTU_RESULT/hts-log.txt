@@ -1,0 +1,13 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 15 Aug 2025 15:02:03 at https://www.gturesults.in/ +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv
+(winhttrack -qwr3%e0C2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (Windows; U; Windows NT 5.0; en-US; rv:1.1) Gecko/20020826" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.gturesults.in/ -O1 "C:\GTU_RESULT" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:02:08	Error: 	"Not Found" (404) at link https://www.gturesults.in/GET (from https://www.gturesults.in/)
+15:02:08	Error: 	"Not Found" (404) at link https://www.gturesults.in/POST (from https://www.gturesults.in/WebResource.axd?d=P3hzJufuWxxnyMSQMgYkIfcLeaJCLtaRZNNS5zlFxRcyRkVU8ZWSqVXmlzW5KJAxXxt9VCakeIUx_IxC6WaHfVuXNf_apPcbd5gu08hcQIs1&t=636511646826842555)
+
+HTTrack Website Copier/3.49-2 mirror complete in 5 seconds : 19 links scanned, 16 files written (3942369 bytes overall) [3960174 bytes received at 792034 bytes/sec], 2741 bytes transferred using HTTP compression in 1 files, ratio 35%, 6.3 requests per connection
+(2 errors, 0 warnings, 0 messages)

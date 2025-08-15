@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.gturesults.in	TRUE	/	FALSE	1999999999	ASP.NET_SessionId	nwo2wv4mwsvicbtxkzkpi0s4
+www.gturesults.in	TRUE	/	FALSE	1999999999	AWSALBTG	uqvVe9S9zu/r2nn5hZLBcWYQJ1htar9TVJL0XYb5BW4AqyLWF2NqtlxCNXSVAV3ovgX61mEnBpC6BtTQWTAO7Jq9Loz97RKk1WzXdpkI6HkK8CU9xgllk8YLBwJSgkW+A7opwmevDNUgnla2vbeHYlbLg7CBkdC71HxS9Ha9GpLE
+www.gturesults.in	TRUE	/	FALSE	1999999999	AWSALBTGCORS	uqvVe9S9zu/r2nn5hZLBcWYQJ1htar9TVJL0XYb5BW4AqyLWF2NqtlxCNXSVAV3ovgX61mEnBpC6BtTQWTAO7Jq9Loz97RKk1WzXdpkI6HkK8CU9xgllk8YLBwJSgkW+A7opwmevDNUgnla2vbeHYlbLg7CBkdC71HxS9Ha9GpLE
+www.gturesults.in	TRUE	/	FALSE	1999999999	SameSite	None
+
